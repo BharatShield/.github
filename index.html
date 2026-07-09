@@ -1,0 +1,123 @@
+<!DOCTYPE html>
+<html lang="en" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bharat Shield V2 | Sovereign Digital Defense</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script type="module">
+        import mermaid from 'https://cdn.jsdelivr.net/npm/mermaid@10/dist/mermaid.esm.min.mjs';
+        mermaid.initialize({ startOnLoad: true, theme: 'dark' });
+    </script>
+    <style>
+        body { background-color: #0f172a; color: #f8fafc; }
+        .glow-text { text-shadow: 0 0 10px rgba(52, 211, 153, 0.5); }
+    </style>
+</head>
+<body class="antialiased selection:bg-emerald-500 selection:text-slate-900">
+
+    <!-- Hero Section -->
+    <header class="relative overflow-hidden py-24 sm:py-32 lg:pb-32 xl:pb-36 border-b border-slate-800">
+        <div class="absolute inset-0 bg-[url('data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHdpZHRoPSI0MCIgaGVpZ2h0PSI0MCI+PHBhdGggZD0iTTAgMGg0MHY0MEgwem0yMCAyMGMtMS4xIDAtMi0uOS0yLTIyczEuMS0yIDItMiAyIC45IDIgMi0uOSAyLTIgMnoiIGZpbGw9IiMzMzQxNTUiIGZpbGwtb3BhY2l0eT0iLjQiLz48L3N2Zz4=')] opacity-20"></div>
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 relative z-10 text-center">
+            <h1 class="text-5xl font-extrabold tracking-tight text-white sm:text-7xl glow-text">
+                BHARAT SHIELD V2
+            </h1>
+            <p class="mt-6 text-xl text-slate-300 max-w-3xl mx-auto">
+                A Unified Command & Control Framework for National Digital Infrastructure[cite: 6].
+            </p>
+            <div class="mt-8 flex justify-center gap-4">
+                <a href="#architecture" class="bg-emerald-500 hover:bg-emerald-400 text-slate-900 font-bold py-3 px-6 rounded-lg transition-all">Explore Architecture</a>
+                <a href="/docs" class="border border-slate-600 hover:border-slate-400 text-white font-semibold py-3 px-6 rounded-lg transition-all">Read Documentation</a>
+            </div>
+        </div>
+    </header>
+
+    <!-- Impact Metrics -->
+    <section class="py-12 bg-slate-800/50">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8 flex flex-wrap justify-center gap-12 text-center">
+            <div>
+                <dt class="text-4xl font-bold text-emerald-400">40%</dt>
+                <dd class="mt-2 text-sm font-medium text-slate-400 uppercase tracking-widest">Projected Cost Reduction[cite: 6]</dd>
+            </div>
+            <div>
+                <dt class="text-4xl font-bold text-emerald-400">100%</dt>
+                <dd class="mt-2 text-sm font-medium text-slate-400 uppercase tracking-widest">Data Sovereignty[cite: 6]</dd>
+            </div>
+            <div>
+                <dt class="text-4xl font-bold text-emerald-400">24/7</dt>
+                <dd class="mt-2 text-sm font-medium text-slate-400 uppercase tracking-widest">National C2 Monitoring[cite: 6]</dd>
+            </div>
+        </div>
+    </section>
+
+    <!-- Three Pillars -->
+    <section class="py-20">
+        <div class="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+            <h2 class="text-3xl font-bold text-center mb-12">Three Pillars of Defense[cite: 6]</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <!-- Pillar 1 -->
+                <div class="bg-slate-800/40 p-8 rounded-2xl border border-slate-700 hover:border-emerald-500/50 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Endpoint (EPP/MDM)[cite: 6]</h3>
+                    <p class="text-slate-400">Securing the device. A universal lightweight agent monitors health and compliance across millions of endpoints[cite: 6].</p>
+                </div>
+                <!-- Pillar 2 -->
+                <div class="bg-slate-800/40 p-8 rounded-2xl border border-slate-700 hover:border-emerald-500/50 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Service (ITSM)[cite: 6]</h3>
+                    <p class="text-slate-400">Managing the workflow. A central portal for hardware/software requests, ensuring accountability for local vendors[cite: 6].</p>
+                </div>
+                <!-- Pillar 3 -->
+                <div class="bg-slate-800/40 p-8 rounded-2xl border border-slate-700 hover:border-emerald-500/50 transition-colors">
+                    <h3 class="text-xl font-bold text-white mb-3">Security (SIEM)[cite: 6]</h3>
+                    <p class="text-slate-400">Detecting the threat. Real-time log aggregation and correlation to spot national-scale cyber anomalies[cite: 6].</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Architecture Diagram (Mermaid) -->
+    <section id="architecture" class="py-20 bg-slate-900 border-t border-slate-800">
+        <div class="mx-auto max-w-5xl px-4 sm:px-6 lg:px-8 text-center">
+            <h2 class="text-3xl font-bold mb-6">The Integration Bus[cite: 6]</h2>
+            <p class="text-slate-400 mb-12">A "Sovereign Overlay" that connects existing systems rather than replacing them[cite: 6].</p>
+            
+            <div class="bg-slate-800 p-6 rounded-xl border border-slate-700 overflow-x-auto">
+                <div class="mermaid">
+                    graph TD
+                        subgraph Endpoints
+                            MDM[Lightweight MDM Agent]
+                        end
+                        
+                        subgraph The Integration Bus
+                            REST[REST: Workflow & ITSM]
+                            gRPC[gRPC: Active Defense / Isolate]
+                            Kafka[Kafka: High-Throughput Logs]
+                            GraphQL[GraphQL: Data Querying]
+                        end
+                        
+                        subgraph Core Infrastructure
+                            LAKE[(Sovereign Data Lake)]
+                            C2[Command & Control Dashboard]
+                        end
+
+                        MDM -->|Hardware Requests| REST
+                        MDM -->|Live Telemetry| gRPC
+                        MDM -->|SIEM Logs| Kafka
+                        
+                        REST --> LAKE
+                        Kafka --> LAKE
+                        LAKE -->|Sync| GraphQL
+                        GraphQL --> C2
+                        C2 -->|Automated Commands| gRPC
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 text-center border-t border-slate-800 mt-12 text-slate-500">
+        <p>Built for National Digital Infrastructure. Open Source. Sovereign. Auditable.</p>
+    </footer>
+
+</body>
+</html>

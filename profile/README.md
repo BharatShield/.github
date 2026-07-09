@@ -1,28 +1,32 @@
-# 🛡️ Bharat Shield V2
+<div align="center">
+  <img src="BharatShield_640.png" alt="Bharat Shield Logo" width="200"/>
 
-![Bharat Shield Logo](https://raw.githubusercontent.com/BharatShield/.github/main/profile/BharatShield_640.png)
+  # BHARAT SHIELD V2
+  **A Unified Command & Control Framework for National Digital Infrastructure.**
 
-**A Unified Command & Control Framework for National Digital Infrastructure**
-
-## 🎯 The Mission
-To provide high-end IT Services at a nominal cost for Education, Healthcare, and Public Distribution Systems through a sovereign digital nervous system. Bharat Shield acts as a "Sovereign Overlay," connecting existing fragmented systems to provide unified identity, data, and security management.
-
-## 🏗️ Core Repositories
-This organization is divided into four primary, interdependent modules:
-
-*   **[`uem`](https://github.com/BharatShield/uem):** Unified Endpoint Management (MDM/EMM). Securely manages endpoints, devices, and access.
-*   **[`itsm`](https://github.com/BharatShield/itsm):** Information Technology Service Management. Handles monitoring, logging, predictive analytics, and workflow management.
-*   **[`siem`](https://github.com/BharatShield/siem):** Security Information and Event Management. Real-time threat detection, log aggregation, and active defense.
-*   **[`mogoj`](https://github.com/BharatShield/mogoj):** Modular Orchestration of Gigantic Operational Judgment. The AI Core driving predictive insights and automated remediation.
-
-## 🛠️ Technology Stack & Engineering Standards
-To maintain high performance, security, and developer velocity, all code generated within this organization MUST adhere to the following standards:
-
-*   **Backend Services:** Python-based using **FastAPI** for high-performance, asynchronous REST/GraphQL APIs.
-*   **Unified Clients:** Built with **Flutter** to ensure seamless cross-platform functionality across all operational dashboards.
-*   **Infrastructure & Deployment:** All services must be fully containerized using **Docker** and orchestrated behind **Nginx** reverse proxies. 
-*   **Observability:** Native integration of the **OpenTelemetry Protocol (OTLP)** for distributed tracing, metrics, and logging across all microservices is strictly required. 
-*   **Documentation:** We follow a strict **Docs-as-Code** philosophy. All repository documentation must be structured for seamless rendering via **Mintlify**.
+  [![Website](https://img.shields.io/badge/Website-Bharat_Shield-10B981?style=for-the-badge)](https://bharatshield.github.io)
+  [![Docs](https://img.shields.io/badge/Docs-Mintlify-3B82F6?style=for-the-badge)](https://bharatshield.github.io/docs)
+</div>
 
 ---
-*Maintained by the Bharat Shield Core Team.*
+
+## 🎯 The Mission
+To provide high-end, sovereign IT Services at a nominal cost for Education, Healthcare, and Public Distribution Systems (PDS) through a secure digital nervous system. 
+
+By prioritizing open-source, locally-built, and fully auditable code, Bharat Shield is designed to deliver a **40% projected cost reduction** while ensuring **100% data sovereignty**.
+
+## 🛡️ The Three Pillars of Defense
+Our federated architecture replaces fragmented vulnerabilities and vendor lock-in with a unified, single-agent ecosystem.
+
+1. **Endpoint (UEM/MDM):** A universal, lightweight Go/Kotlin agent to secure, monitor, and manage health and compliance across millions of devices.
+2. **Service (ITSM):** A centralized workflow and asset management portal ensuring strict accountability for local hardware and software vendors.
+3. **Security (SIEM):** A modern, ClickHouse-backed telemetry and log aggregation engine utilizing Sigma rules to detect and isolate national-scale cyber anomalies in real-time.
+
+## 🧠 MOGOJ (Modular Orchestration of Gigantic Operational Judgment)
+The forthcoming AI core of Bharat Shield. MOGOJ ingests live vulnerability feeds (CISA KEV, OSV, Exploit-DB) and dark web threat intelligence directly into our Sovereign Data Lake, enabling predictive attack vector mapping rather than reactive patching.
+
+## 🤝 Open Source Strategy
+Bharat Shield commoditizes the software layer. By utilizing a vendor-agnostic integration bus (REST, gRPC, Kafka, GraphQL), we ensure the government owns the data, not the vendors. 
+
+---
+*Built for digital sovereignty. Managed as Code.*

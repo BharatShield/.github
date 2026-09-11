@@ -1,7 +1,7 @@
 <div align="center">
   <img src="BharatShield_640.png" alt="Bharat Shield Logo" width="200"/>
 
-  # BHARAT SHIELD V2
+  # BHARAT SHIELD
   **A Unified Command & Control Framework for National Digital Infrastructure.**
 
   [![Website](https://img.shields.io/badge/Website-Bharat_Shield-10B981?style=for-the-badge)](https://bharatshield.github.io)

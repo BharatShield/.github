@@ -107,6 +107,10 @@ The project is being prepared for open contribution. Until the specification bas
 - **Open an issue** in [`docs`](https://github.com/BharatShield/docs/issues) for anything ambiguous, missing or contradictory. Contradictions in a specification are defects, and they are welcome reports.
 - **Security matters** should not be filed as public issues.
 
+## Charter volunteers
+
+BharatShield is a volunteer research project. The people who convened it hold equal standing and are listed alphabetically — **[meet the charter volunteers](./CONTRIBUTORS.md)**.
+
 ## Licence
 
 MIT. See [LICENSE](../LICENSE).

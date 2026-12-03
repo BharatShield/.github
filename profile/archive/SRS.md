@@ -1,3 +1,12 @@
+> [!WARNING]
+> **DEPRECATED — 3 December 2026.** This document describes the superseded **"Bharat Shield V2"** plan and is retained for historical reference only.
+>
+> It is **not current**, and parts of it are actively contradicted by the specification: it names Kafka where the platform now standardises on NATS JetStream, GraphQL where it now uses gRPC, and JWT-based stateless identity where it now uses Keycloak with mTLS. The "40% cost reduction" and similar figures were planning assumptions, not measured results.
+>
+> **Do not build from this document.** The authoritative specification is [BharatShield/docs](https://github.com/BharatShield/docs) — start with [Vision.md](https://github.com/BharatShield/docs/blob/main/Vision.md).
+
+---
+
 # Software Requirements Specification (SRS) - Bharat Shield V2
 
 ## 1. Introduction

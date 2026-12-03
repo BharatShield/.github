@@ -1,5 +1,7 @@
 # Charter Volunteers
 
+> Published at **<https://bharatshield.github.io/contributors.html>**. This file is the repository record; the site is the public page.
+
 > **A few seasoned professionals came together to build this idea of sovereign cyber security — by Indians, in India, and for the world, and for free.**
 >
 > It is a research project. It has not planned or published any commercial agenda. Any derivative of this work in progress is welcome, as long as it helps Bharat.

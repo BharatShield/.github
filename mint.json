@@ -1,6 +1,6 @@
 {
   "$schema": "https://mintlify.com/schema.json",
-  "name": "Bharat Shield",
+  "name": "BharatShield",
   "logo": {
     "dark": "/profile/BharatShield_640.png",
     "light": "/profile/BharatShield_640.png"
@@ -14,23 +14,24 @@
     {
       "name": "GitHub Organization",
       "url": "https://github.com/BharatShield"
+    },
+    {
+      "name": "Specification",
+      "url": "https://github.com/BharatShield/docs"
     }
   ],
   "navigation": [
     {
-      "group": "Core Specifications",
+      "group": "Overview",
       "pages": [
-        "profile/README",
-        "profile/SRS"
+        "profile/README"
       ]
     },
     {
-      "group": "System Modules (Drafts)",
+      "group": "Archive (superseded)",
       "pages": [
-        "profile/uem_spec",
-        "profile/itsm_spec",
-        "profile/siem_spec",
-        "profile/mogoj_spec"
+        "profile/archive/SRS",
+        "profile/archive/Bharat Shield V2 Whitepaper"
       ]
     }
   ],

@@ -8,7 +8,7 @@
   Open source · Open standard · Open weight · MIT licensed
 
   [![Specification](https://img.shields.io/badge/Specification-BharatShield%2Fdocs-1E3A8A?style=for-the-badge)](https://github.com/BharatShield/docs)
-  [![Licence](https://img.shields.io/badge/Licence-MIT-10B981?style=for-the-badge)](./LICENSE)
+  [![Licence](https://img.shields.io/badge/Licence-MIT-10B981?style=for-the-badge)](../LICENSE)
 </div>
 
 ---
@@ -109,10 +109,10 @@ The project is being prepared for open contribution. Until the specification bas
 
 ## Licence
 
-MIT. See [LICENSE](./LICENSE).
+MIT. See [LICENSE](../LICENSE).
 
 Third-party platform programmes this project depends on — Samsung Knox, Apple Developer Enterprise, Google EMM and Play Integrity — are governed by their own terms and are not covered by this grant.
 
 ---
 
-<sub>**Superseded documents.** The earlier "Bharat Shield V2" whitepaper and software requirements specification are retained for historical reference in [`profile/archive/`](./profile/archive) and are marked deprecated. They describe a plan that has since been replaced; do not build from them.</sub>
+<sub>**Superseded documents.** The earlier "Bharat Shield V2" whitepaper and software requirements specification are retained for historical reference in [`profile/archive/`](./archive) and are marked deprecated. They describe a plan that has since been replaced; do not build from them.</sub>

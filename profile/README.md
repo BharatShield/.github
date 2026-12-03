@@ -7,6 +7,7 @@
 
   Open source · Open standard · Open weight · MIT licensed
 
+  [![Website](https://img.shields.io/badge/Website-bharatshield.github.io-2F6FED?style=for-the-badge)](https://bharatshield.github.io/)
   [![Specification](https://img.shields.io/badge/Specification-BharatShield%2Fdocs-1E3A8A?style=for-the-badge)](https://github.com/BharatShield/docs)
   [![Licence](https://img.shields.io/badge/Licence-MIT-10B981?style=for-the-badge)](../LICENSE)
 </div>
@@ -59,6 +60,8 @@ The **Dashboard** modules in each pillar are deliberately not competitors to com
 
 ## Start here
 
+**→ [bharatshield.github.io](https://bharatshield.github.io/)** — the project site: mission, architecture and status.
+
 **→ [BharatShield/docs](https://github.com/BharatShield/docs)** — the specification hub. Everything else in this organisation is generated from it.
 
 Recommended reading order:
@@ -109,7 +112,7 @@ The project is being prepared for open contribution. Until the specification bas
 
 ## Charter volunteers
 
-BharatShield is a volunteer research project. The people who convened it hold equal standing and are listed alphabetically — **[meet the charter volunteers](./CONTRIBUTORS.md)**.
+BharatShield is a volunteer research project. The people who convened it hold equal standing and are listed alphabetically — **[meet the charter volunteers](https://bharatshield.github.io/contributors.html)**.
 
 ## Licence
 

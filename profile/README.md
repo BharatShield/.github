@@ -9,6 +9,7 @@
 
   [![Website](https://img.shields.io/badge/Website-bharatshield.github.io-2F6FED?style=for-the-badge)](https://bharatshield.github.io/)
   [![Specification](https://img.shields.io/badge/Specification-BharatShield%2Fdocs-1E3A8A?style=for-the-badge)](https://github.com/BharatShield/docs)
+  [![Models](https://img.shields.io/badge/Models-huggingface.co%2Fbharatshield-FFD21E?style=for-the-badge)](https://huggingface.co/bharatshield)
   [![Licence](https://img.shields.io/badge/Licence-MIT-10B981?style=for-the-badge)](../LICENSE)
 </div>
 
@@ -101,6 +102,7 @@ Stated plainly, because a public project should be readable about where it stand
 | [`ninja-oss`](https://github.com/BharatShield/ninja-oss) · [`ninja-dashboard`](https://github.com/BharatShield/ninja-dashboard) · [`ninja-oracle`](https://github.com/BharatShield/ninja-oracle) | Pillar 3 — SIEM, log lakehouse and SOAR |
 | [`mogoj-c2`](https://github.com/BharatShield/mogoj-c2) | Macro orchestration and sovereign command authority |
 | [`cc2-console`](https://github.com/BharatShield/cc2-console) | 24×7 cross-pillar command cockpit |
+| [huggingface.co/bharatshield](https://huggingface.co/bharatshield) | The published weights and adapters (Hugging Face) |
 
 ## Contributing
 
